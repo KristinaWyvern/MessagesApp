@@ -1,0 +1,49 @@
+.App {
+  text-align: center;
+}
+
+
+.App-header {
+  background-color: #121212;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: #ffffff;
+}
+
+.buttom{
+  color: #212121;
+  background:  #edc01c;
+  width: 10rem;
+  height: 3rem;
+  font-size: 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  font-weight: bold;
+}
+
+.inputItem{
+  color: #ffffff;
+  background:  #ffffff1a;
+  width: 20rem;
+  height: 3rem;
+  font-size: 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  padding-bottom: 0.5rem;
+  padding-top: 0.5rem;
+  margin-bottom: 0.2rem;
+  margin-top: 0.2rem;
+}
+
+#message{
+  height: 10rem;
+}
+
+.errors{
+  color: #cf0b0b;
+  font-size: 1rem;
+}

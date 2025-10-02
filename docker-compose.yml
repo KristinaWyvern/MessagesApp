@@ -1,0 +1,17 @@
+version: "3.8"
+services:
+  frontend:
+    build: ./client
+    container_name: frontend_c
+    ports:
+      - '3000:3000'
+  backend:
+    build: ./server
+    container_name: backend_c 
+    volumes:
+      - ./server/db/MessageDb.db:/app/db/MessageDb.db
+    ports:
+      - '3001:3001'
+    stdin_open: true
+    tty: true
+  
