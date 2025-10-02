@@ -1,10 +1,4 @@
-# MessageForm
-
-## Prerequisites
-- React
-- Express
-- SQLite
-- Docker
+# MessagesApp
 
 ## How To Run
 
